@@ -1,19 +1,25 @@
-# Elmo Hikes
+# Health Tracker
 
 ## Overview
 
-Elmo Hikes is a client-side JavaScript web application that helps users discover and explore hiking trails. The app displays a curated list of hike trails, each with details such as name, location, difficulty, and an image. Users can browse the list and mark their favorite trails for easy access later.
+Our project is a web application designed to help users build and maintain healthy habits while staying organized in their daily lives. The application provides tools that allow users to set daily goals, track their progress, manage reminders, and organize upcoming events.
 
-Developed for the COMP 1800 course, this project applies User-Centred Design practices and agile project management, and demonstrates integration with Firebase backend services for storing user favorites.
+Three features that support the theme (older and wiser) are
+-  Daily Goals page: Allows users to set personal goals and track their progress, encouraging consistency and responsibility.
+-  Reminders page: Helps users remember important activities such as studying, walking, and staying hydrated, promoting better daily habits.
+-  Events page: Allows users to organize upcoming events and activities, helping them improve their time management and planning skills.
+Together these features encourage users to make better decisions and build habits that can benefit them as they grow older
 
 ---
 
 ## Features
 
-- Browse a list of curated hiking trails with images and details
-- Mark and unmark trails as favorites
-- View a personalized list of favorite hikes
-- Responsive design for desktop and mobile
+- User can create goals and also edit and delete them 
+- Events page lets user save events that they want to remember
+- Tracking page that has a stopwatch and countdown feature
+- Reminder page that can be used to set reminders
+- Profile page that displays information + can be edited
+- Navigation bar lets users navigate around the web application
 
 ---
 
@@ -37,10 +43,13 @@ To run the application locally:
 
 Once the application is running:
 
-1.  Browse the list of hiking trails displayed on the main page.
-2.  Click the heart icon (or similar) to mark a trail as a favorite.
-3.  View your favorite hikes in the favorites section.
-
+1.  login in or sign up with your name and email
+2.  create and delete goals.
+3.  click on check box to move goal to completed section.
+4.  create events.
+5.  set reminders.
+6.  edit and save changes in your profile.
+7.  set a countdown or use the stop watch in the tracker page.
 ---
 
 ## Project Structure
@@ -48,14 +57,33 @@ Once the application is running:
 ```
 elmo-hikes/
 ├── src/
+│   ├── add-event.js
+│   ├── add-goal.js
+│   ├── authentication.js
+│   ├── createReminder.js
+│   ├── firbaseConfig.js
+│   ├── goals.js
+│   ├── loginSignup.js
 │   ├── main.js
+│   ├── profile.js
+│   ├── sit-navbar.js
 ├── styles/
 │   └── style.css
 ├── public/
 ├── images/
+├── add-goals.html
+├── createReminder.html
+├── goals.html
 ├── index.html
+├── login.html
+├── main.html
+├── newEvent.html
+├── package-lock.json
 ├── package.json
+├── profile.html
 ├── README.md
+├── reminder.html
+├── tracker.html
 ```
 
 ---
@@ -82,17 +110,13 @@ elmo-hikes/
 
 ### Limitations
 
-- Limited trail details (e.g., no live trail conditions).
-- Accessibility features can be further improved.
+- unable to delete or edit events created.
+- No push notification for reminders and events.
 
 ### Future Work
 
-- Implement map view and trailhead directions.
-- Add filtering and sorting options (e.g., by difficulty, distance).
-- Create a dark mode for better usability in low-light conditions.
+- Implement Sleep overview feature.
+- implement health score.
+- implement a push notification function for reminders and events.
 
 ---
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
