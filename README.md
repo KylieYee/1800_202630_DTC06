@@ -2,7 +2,7 @@
 
 ## Overview
 
-Elmo Hikes is a client-side JavaScript web application that helps users discover and explore hiking trails. The app displays a curated list of hike trails, each with details such as name, location, difficulty, and an image. Users can browse the list and mark their favorite trails for easy access later.
+Our application helps people build and maintain healthy habits, especially assisting with time management. It has a goal tracker, can create reminders, has a timer (stopwatch/countdown) and can create events
 
 Developed for the COMP 1800 course, this project applies User-Centred Design practices and agile project management, and demonstrates integration with Firebase backend services for storing user favorites.
 
@@ -10,9 +10,11 @@ Developed for the COMP 1800 course, this project applies User-Centred Design pra
 
 ## Features
 
-- Browse a list of curated hiking trails with images and details
-- Mark and unmark trails as favorites
-- View a personalized list of favorite hikes
+- Explore different options for time management
+- Create goals
+- Track upcoming events
+- Create, edit, delete, and mark complete reminders
+- Built in stopwatch/countdown
 - Responsive design for desktop and mobile
 
 ---
@@ -37,18 +39,27 @@ To run the application locally:
 
 Once the application is running:
 
-1.  Browse the list of hiking trails displayed on the main page.
-2.  Click the heart icon (or similar) to mark a trail as a favorite.
-3.  View your favorite hikes in the favorites section.
+- Goal track, set reminders, set events, or utilize the stopwatch/countdown
 
 ---
 
 ## Project Structure
 
 ```
-elmo-hikes/
+1800_202630_DTC06/
 ├── src/
 │   ├── main.js
+│   ├── add-event.js
+│   ├── add-goal.js
+│   ├── authentication.js
+│   ├── createReminder.js
+│   ├── eachReminder.js
+│   ├── firebaseConfig.js
+│   ├── goals.js
+│   ├── loginSignup.js
+│   ├── profile.js
+│   ├── reminder.js
+│   ├── tracker.js
 ├── styles/
 │   └── style.css
 ├── public/
