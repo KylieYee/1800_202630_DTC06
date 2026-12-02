@@ -8,11 +8,18 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@rollup/wasm-node": "^4.69.2",
     "vite": "^7.0.0"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.2",
     "firebase": "^13.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node"
   }
 }
