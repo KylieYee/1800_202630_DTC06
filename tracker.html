@@ -28,12 +28,6 @@
                         style="width: 48px; height: 48px; object-fit: cover;">
                 </a>
     
-                <!-- Mobile menu button -->
-                <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-    
                 <!-- Navigation links -->
                 <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
                     <div class="navbar-nav text-center">
@@ -130,59 +124,67 @@
 
     <!-- Bottom Navigation Bar -->
     <div class="position-fixed bottom-0 start-0 w-100">
-        <header class="" style="background-color: grey;">
-            <nav>
-                <div class="container-fluid justify-content-center px-1 px-sm-3">
+      <div class="" style="background-color: grey;">
+        <nav>
+          <div class="container-fluid justify-content-center px-1 px-sm-3">
     
-                    <div class="navbar-collapse justify-content-center show">
+            <div class="navbar-collapse justify-content-center show">
     
-                        <!-- Hides bottom navigation bar when not in mobile view -->
-                        <div
-                            class="navbar-nav flex-row align-items-center justify-content-around w-100 md:d-none d-md-none">
-                            <!----------------------->
+              <!-- Hides bottom navigation bar when not in mobile view -->
+              <div class="navbar-nav flex-row align-items-center justify-content-around w-100 md:d-none d-md-none text-white">
+                <!----------------------->
     
-                            <!-- Bottom Navigation Bar Icons-->
-                            <a href="main.html" class="nav-link px-1 px-sm-3 ">
-                                <img src="images/images.png" alt="home button"
-                                    class="rounded-circle border border-2 border-white"
-                                    style="width: 48px; height: 48px; object-fit: cover;">
-                            </a>
-    
-                            <a href="newEvent.html" class="nav-link px-1 px-sm-3 ">
-                                <img src="images/images-2.png" alt="home button"
-                                    class="rounded-circle border border-2 border-white"
-                                    style="width: 48px; height: 48px; object-fit: cover;">
-                            </a>
-    
-                            <a href="tracker.html" class="nav-link px-1 px-sm-3 ">
-                                <img src="images/images-3.png" alt="home button"
-                                    class="rounded-circle border border-2 border-white"
-                                    style="width: 48px; height: 48px; object-fit: cover;">
-                            </a>
-    
-                            <a href="reminder.html" class="nav-link px-1 px-sm-3">
-                                <img src="images/images-4.png" alt="home button"
-                                    class="rounded-circle border border-2 border-white"
-                                    style="width: 48px; height: 48px; object-fit: cover;">
-                            </a>
-    
-                            <a href="profile.html" class="nav-link px-1 px-sm-3 ">
-                                <img src="images/images-5.png" alt="home button"
-                                    class="rounded-circle border border-2 border-white"
-                                    style="width: 48px; height: 48px; object-fit: cover;">
-                            </a>
-                            <!----------------------->
-                        </div>
-                    </div>
-    
+                <!-- Bottom Navigation Bar Icons-->
+                <div>
+                  <a href="main.html" class="nav-link px-1 px-sm-3 ">
+                  <img src="images/images.png" alt="home button" class="rounded-circle border border-2 border-white"
+                    style="width: 48px; height: 48px; object-fit: cover;">
+                  </a>
+                  <p class="text-center">Home</p>
                 </div>
-            </nav>
-        </header>
+    
+                <div>
+                  <a href="newEvent.html" class="nav-link px-1 px-sm-3 ">
+                  <img src="images/images-2.png" alt="home button" class="rounded-circle border border-2 border-white"
+                    style="width: 48px; height: 48px; object-fit: cover;">
+                  </a>
+                  <p class="text-center">Events</p>
+                </div>
+    
+                <div>
+                  <a href="tracker.html" class="nav-link px-1 px-sm-3 ">
+                  <img src="images/images-3.png" alt="home button" class="rounded-circle border border-2 border-white"
+                    style="width: 48px; height: 48px; object-fit: cover;">
+                  </a>
+                  <p class="text-center">Tracker</p>
+                </div>
+    
+                <div>
+                  <a href="reminder.html" class="nav-link px-1 px-sm-3">
+                  <img src="images/images-4.png" alt="home button" class="rounded-circle border border-2 border-white"
+                    style="width: 48px; height: 48px; object-fit: cover;">
+                  </a>
+                  <p class="text-center">Reminders</p>
+                </div>
+    
+                <div>
+                  <a href="profile.html" class="nav-link px-1 px-sm-3 ">
+                  <img src="images/images-5.png" alt="home button" class="rounded-circle border border-2 border-white"
+                    style="width: 48px; height: 48px; object-fit: cover;">
+                  </a>
+                  <p class="text-center">Profile</p>
+                </div>
+                <!----------------------->
+              </div>
+            </div>
+    
+          </div>
+        </nav>
+      </div>
     </div>
-    <script type="module" src="/src/main.js"></script>
-    <script type="module" src="/src/tracker.js"></script>
     <!-- Bottom Navigation Bar Ends Here ---->
 
-    
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/tracker.js"></script>
 </body>
 </html>
