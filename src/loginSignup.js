@@ -8,7 +8,7 @@
 
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap";
-//import "./styles/style.css";
+
 import { loginUser, signupUser, authErrorMessage } from "./authentication.js";
 
 // --- Login and Signup Page ---
@@ -57,15 +57,15 @@ function initAuthUI() {
   // --- Event Listeners ---
   // Toggle buttons
   toSignupBtn?.addEventListener("click", (e) => {
-    e.preventDefault();
+    e.preventDefault(); //prevents refresh on click
     hideError();
     setVisible(loginView, false);
-    setVisible(signupView, true);
+    setVisible(signupView, true); 
     signupView?.querySelector("input")?.focus();
   });
 
   toLoginBtn?.addEventListener("click", (e) => {
-    e.preventDefault();
+    e.preventDefault(); //prevents refresh on click
     hideError();
     setVisible(signupView, false);
     setVisible(loginView, true);

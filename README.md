@@ -2,7 +2,11 @@
 
 ## Overview
 
+<<<<<<< HEAD
 Our project is a web application designed to help users build and maintain healthy habits while staying organized in their daily lives. The application provides tools that allow users to set daily goals, track their progress, manage reminders, and organize upcoming events.
+=======
+Our application helps people build and maintain healthy habits, especially assisting with time management. It has a goal tracker, can create reminders, has a timer (stopwatch/countdown) and can create events
+>>>>>>> develop
 
 Three features that support the theme (older and wiser) are
 -  Daily Goals page: Allows users to set personal goals and track their progress, encouraging consistency and responsibility.
@@ -14,10 +18,12 @@ Together these features encourage users to make better decisions and build habit
 
 ## Features
 
-- User can create goals and also edit and delete them 
-- Events page lets user save events that they want to remember
-- Tracking page that has a stopwatch and countdown feature
-- Reminder page that can be used to set reminders
+- Explore different options for time management
+- Create, edit and delete goals
+- Save upcoming events from events page
+- Create, edit, delete, and mark complete reminders from reminder page
+- Built in stopwatch/countdown from tracking page
+- Responsive design for desktop and mobile
 - Profile page that displays information + can be edited
 - Navigation bar lets users navigate around the web application
 
@@ -55,7 +61,7 @@ Once the application is running:
 ## Project Structure
 
 ```
-elmo-hikes/
+1800_202630_DTC06/
 ├── src/
 │   ├── add-event.js
 │   ├── add-goal.js
@@ -65,22 +71,41 @@ elmo-hikes/
 │   ├── goals.js
 │   ├── loginSignup.js
 │   ├── main.js
+│   ├── add-event.js
+│   ├── add-goal.js
+│   ├── authentication.js
+│   ├── createReminder.js
+│   ├── eachReminder.js
+│   ├── firebaseConfig.js
+│   ├── goals.js
+│   ├── loginSignup.js
 │   ├── profile.js
-│   ├── sit-navbar.js
+│   ├── reminder.js
+│   ├── tracker.js
 ├── styles/
 │   └── style.css
 ├── public/
 ├── images/
-├── add-goals.html
-├── createReminder.html
-├── goals.html
+├── main.js
+│   ├── blank-profile-picture-973460_1280.png
+│   ├── events.jpg
+│   ├── images-2.png
+│   ├── images-3.png
+│   ├── images-4.png
+│   ├── images-5.png
+│   ├── images.png
 ├── index.html
+├── add-goal.html
+├── createReminder.html
+├── goal.html
 ├── login.html
 ├── main.html
 ├── newEvent.html
-├── package-lock.json
-├── package.json
 ├── profile.html
+├── reminder.html
+├── tracker.html
+├── package.json
+├── package-lock.json
 ├── README.md
 ├── reminder.html
 ├── tracker.html
@@ -93,14 +118,14 @@ elmo-hikes/
 
 
 - **Samson Joseph** - BCIT CST student with a passion for finance and flying planes. I am mostly into combat flight simulators like DCS.
-- **Nikki** - BCIT CST Student with a passion for dogs and reading. Fun fact: I buy my dogs treats and toys daily.gi
-- **Kylie** - BCIT CST Student who likes reading and video games and has two doggies (Roxy & Pibble)
+- **Nikki** - BCIT CST Student with a passion for dogs and reading. Fun fact: I buy my dogs treats and toys daily.
+- **Kylie** - BCIT CST Student who likes reading and video games and has two doggies (Roxy & Pibble).
 
 ---
 
 ## Acknowledgments
 
-- Trail data and images are for demonstration purposes only.
+- Images are for demonstrative purposes only
 - Code snippets were adapted from resources such as [Stack Overflow](https://stackoverflow.com/) and [MDN Web Docs](https://developer.mozilla.org/).
 - Icons sourced from [FontAwesome](https://fontawesome.com/) and images from [Unsplash](https://unsplash.com/).
 
@@ -110,13 +135,16 @@ elmo-hikes/
 
 ### Limitations
 
+- Limited time management date details (e.g., inputting date/time do nothing but display).
 - unable to delete or edit events created.
 - No push notification for reminders and events.
+- Time management features can be improved further
 
 ### Future Work
 
+- Implement push reminders, reminder organized by date + repeating push reminder
+- Make events a visual calendar displaying events
 - Implement Sleep overview feature.
 - implement health score.
-- implement a push notification function for reminders and events.
 
 ---
