@@ -1,17 +1,3 @@
-import { getAuth, onAuthStateChanged } from "firebase/auth";
-import { db } from "./firebaseConfig.js";
-import { doc, onSnapshot } from "firebase/firestore";
-import {
-  collection,
-  getDoc,
-  getDocs,
-  addDoc,
-  serverTimestamp,
-  deleteDoc
-} from "firebase/firestore";
-import { setDoc, arrayUnion, arrayRemove } from "firebase/firestore";
-
-
 let seconds = 0; //seconds
 let interval = null; // tracks timer
 let isRunning = false; //if timer going
