@@ -2,15 +2,12 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap";
 
 import { getAuth, onAuthStateChanged } from "firebase/auth";
-import { onAuthReady } from "/src/authentication.js";
 import { db } from "./firebaseConfig.js";
-import { doc, onSnapshot } from "firebase/firestore";
+import { doc } from "firebase/firestore";
 import {
   collection,
   getDoc,
   getDocs,
-  addDoc,
-  serverTimestamp,
   deleteDoc
 } from "firebase/firestore";
 import { setDoc, arrayUnion, arrayRemove } from "firebase/firestore";

@@ -3,14 +3,7 @@ import "bootstrap";
 
 import { onAuthReady } from "/src/authentication.js";
 import { db } from "./firebaseConfig.js";
-import { doc, onSnapshot } from "firebase/firestore";
-import {
-  collection,
-  getDoc,
-  getDocs,
-  addDoc,
-  serverTimestamp,
-} from "firebase/firestore";
+import { doc, getDoc } from "firebase/firestore";
 
 function showName(nameElement) {
   // Pass a CALLBACK function to run when Firebase finishes checking login status
