@@ -80,7 +80,7 @@
           <div class="col-12 col-md-8 col-lg-6 mb-3">
             <div class="card border-0 rounded-5 bg-light mb-3">
               <div class="card-body">
-                <div class="d-flex justify-content-between">
+                <div class="d-flex justify-content-between mb-3">
                   <p>Timer:</p>
                   <div class="btn-group">
                     <input type="radio" class="btn-check" name="options" id="stopwatch-btn" autocomplete="off" checked>
@@ -95,7 +95,7 @@
                 </div>
                 <div class="d-flex justify-content-between align-items-center">
                   <h1 id="timer-display">00:00:00</h1>
-                  <button id="toggle-btn">
+                  <button class="btn border-0" style="background-color: lightgray" id="toggle-btn">
                     <i class="bi bi-play display-1"></i>
                   </button>
                 </div>
@@ -109,7 +109,7 @@
                     <label for="second-input">Seconds:</label>
                     <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" maxlength="2" size="2" id="second-input" name="second-input" style="width: 10%"/>
                   </form>
-                  <a class="btn btn-primary" id="reset-timer">Reset Timer</a>
+                  <a class="btn btn-primary border-0" style="background-color: #d97706;" id="reset-timer">Reset Timer</a>
                 </div>
               </div>
             </div>
@@ -156,7 +156,7 @@
                   <img src="images/images-3.png" alt="home button" class="rounded-circle border border-2 border-white"
                     style="width: 48px; height: 48px; object-fit: cover;">
                   </a>
-                  <p class="text-center">Tracker</p>
+                  <p class="text-center fw-bold" style="color: #f59e0b;">Tracker</p>
                 </div>
     
                 <div>
