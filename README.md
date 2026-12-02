@@ -64,8 +64,26 @@ Once the application is running:
 │   └── style.css
 ├── public/
 ├── images/
+├── main.js
+│   ├── blank-profile-picture-973460_1280.png
+│   ├── events.jpg
+│   ├── images-2.png
+│   ├── images-3.png
+│   ├── images-4.png
+│   ├── images-5.png
+│   ├── images.png
 ├── index.html
+├── add-goal.html
+├── createReminder.html
+├── goal.html
+├── login.html
+├── main.html
+├── newEvent.html
+├── profile.html
+├── reminder.html
+├── tracker.html
 ├── package.json
+├── package-lock.json
 ├── README.md
 ```
 
@@ -76,14 +94,14 @@ Once the application is running:
 
 
 - **Samson Joseph** - BCIT CST student with a passion for finance and flying planes. I am mostly into combat flight simulators like DCS.
-- **Nikki** - BCIT CST Student with a passion for dogs and reading. Fun fact: I buy my dogs treats and toys daily.gi
-- **Kylie** - BCIT CST Student who likes reading and video games and has two doggies (Roxy & Pibble)
+- **Nikki** - BCIT CST Student with a passion for dogs and reading. Fun fact: I buy my dogs treats and toys daily.
+- **Kylie** - BCIT CST Student who likes reading and video games and has two doggies (Roxy & Pibble).
 
 ---
 
 ## Acknowledgments
 
-- Trail data and images are for demonstration purposes only.
+- Images are for demonstrative purposes only
 - Code snippets were adapted from resources such as [Stack Overflow](https://stackoverflow.com/) and [MDN Web Docs](https://developer.mozilla.org/).
 - Icons sourced from [FontAwesome](https://fontawesome.com/) and images from [Unsplash](https://unsplash.com/).
 
@@ -93,14 +111,14 @@ Once the application is running:
 
 ### Limitations
 
-- Limited trail details (e.g., no live trail conditions).
-- Accessibility features can be further improved.
+- Limited time management date details (e.g., inputting date/time do nothing but display).
+- Time management features can be improved further
 
 ### Future Work
 
-- Implement map view and trailhead directions.
-- Add filtering and sorting options (e.g., by difficulty, distance).
-- Create a dark mode for better usability in low-light conditions.
+- Implement push reminders, reminder organized by date + repeating push reminder
+- Make events a visual calendar displaying events
+- Create a dark mode for better usability in low-light conditions
 
 ---
 
