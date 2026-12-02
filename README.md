@@ -2,11 +2,7 @@
 
 ## Overview
 
-<<<<<<< HEAD
 Our project is a web application designed to help users build and maintain healthy habits while staying organized in their daily lives. The application provides tools that allow users to set daily goals, track their progress, manage reminders, and organize upcoming events.
-=======
-Our application helps people build and maintain healthy habits, especially assisting with time management. It has a goal tracker, can create reminders, has a timer (stopwatch/countdown) and can create events
->>>>>>> develop
 
 Three features that support the theme (older and wiser) are
 -  Daily Goals page: Allows users to set personal goals and track their progress, encouraging consistency and responsibility.
