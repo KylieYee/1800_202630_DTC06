@@ -122,6 +122,11 @@ Once the application is running:
 ## Acknowledgments
 
 - Images are for demonstrative purposes only
+- Profile image from[https://www.google.com/imgres?q=profile%20photo%20png&imgurl=https%3A%2F%2Fpng.pngitem.com%2Fpimgs%2Fs%2F30-307416_profile-icon-png-image-free-download-searchpng-employee.png&imgrefurl=https%3A%2F%2Fwww.pngitem.com%2Fmiddle%2FhhmRJo_profile-icon-png-image-free-download-searchpng-employee%2F&docid=k05WWWYK4vNA7M&tbnid=GT7_clBqDJm7vM&vet=12ahUKEwia3o6GqbqYAxU5EDQIHZ7_FW4QnPAOegUI_QEQAA..i&w=238&h=280&hcb=2&ved=2ahUKEwia3o6GqbqYAxU5EDQIHZ7_FW4QnPAOegUI_QEQAA]
+- Events image from [https://share.google/ZRXVxQxvC5mWfQour]
+- Tracker  image from [https://share.google/tysUBlgQwusj0n4TJ]
+- Reminder  image from [https://share.google/JhpHrYpva1i1eTOYW]
+- Home  image from [https://share.google/zDVNmmw8yk7dMugtO]
 - Code snippets were adapted from resources such as [Stack Overflow](https://stackoverflow.com/) and [MDN Web Docs](https://developer.mozilla.org/).
 - Icons sourced from [FontAwesome](https://fontawesome.com/) and images from [Unsplash](https://unsplash.com/).
 
