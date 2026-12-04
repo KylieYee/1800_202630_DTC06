@@ -1,3 +1,5 @@
+//functions: loadReminder (submit)
+
 import { getAuth, onAuthStateChanged } from "firebase/auth";
 import { collection, addDoc, serverTimestamp, doc, getDoc, updateDoc } from "firebase/firestore";
 import { db } from "./firebaseConfig";

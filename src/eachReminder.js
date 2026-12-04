@@ -1,3 +1,5 @@
+// displayReminders (when editing)
+
 import { getAuth, onAuthStateChanged } from "firebase/auth";
 import { db } from "./firebaseConfig.js";
 import { doc, getDoc, } from "firebase/firestore";

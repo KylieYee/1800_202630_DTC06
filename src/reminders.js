@@ -1,3 +1,4 @@
+//functions: display reminders, checkbox reminders, delete reminders
 //bootstrap imports
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap";
